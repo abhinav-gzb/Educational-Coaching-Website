@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abhinav Classes – PCM & JEE Coaching</title>
+<meta name="description" content="Abhinav Classes: Physics, Chemistry & Mathematics coaching for Class 11, 12, JEE Main, JEE Advanced and CBSE Boards.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#101D3A;--blue:#2563EB;--or:#F59E0B;--bg:#fff;--lt:#F4F7FB;--tx:#1e293b;--mu:#64748b;--card:#fff;--bd:#e2e8f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--lt:#111a2e;--tx:#e2e8f0;--mu:#94a3b8;--card:#16213a;--bd:#25324d;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6}
+h1,h2,h3{font-family:Poppins,Inter,sans-serif;line-height:1.2;margin:0 0 .6rem}
+a{color:inherit;text-decoration:none}
+.w{max-width:1100px;margin:auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navy);color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{font-family:Poppins;font-weight:800;font-size:1.2rem}.logo b{color:var(--or)}
+.menu{display:flex;gap:4px;flex-wrap:wrap}
+.menu a{padding:8px 12px;border-radius:8px;font-size:.92rem;opacity:.85}
+.menu a:hover,.menu a.on{background:rgba(255,255,255,.12);opacity:1}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.6rem}
+@media(max-width:820px){.burger{display:block}.menu{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy);flex-direction:column;padding:10px 20px}.menu.open{display:flex}}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;font-weight:600;border:0;cursor:pointer;font-size:1rem;transition:.2s}
+.b1{background:var(--or);color:#101D3A}.b2{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.b3{background:var(--blue);color:#fff}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.hero{background:linear-gradient(135deg,#101D3A,#1b3a8a 70%,#2563EB);color:#fff;padding:70px 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800}.hero h1 span{color:var(--or)}
+.hero p{opacity:.9;font-size:1.1rem;max-width:520px}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}.art{display:none}}
+.art svg{width:100%;animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-10px)}}
+section{padding:60px 0}.alt{background:var(--lt)}
+.t{text-align:center;margin-bottom:34px}.t p{color:var(--mu);max-width:600px;margin:auto}
+.tag{color:var(--blue);font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:24px;box-shadow:0 4px 18px rgba(16,29,58,.06);transition:.25s}
+.c:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(37,99,235,.15)}
+.ic{font-size:2rem}.ph{width:100%;aspect-ratio:1;border-radius:14px;background:linear-gradient(135deg,var(--navy),var(--blue));display:grid;place-items:center;color:#fff;font:700 2.6rem Poppins;margin-bottom:14px}
+.pill{display:inline-block;background:rgba(37,99,235,.12);color:var(--blue);padding:3px 10px;border-radius:99px;font-size:.78rem;margin:2px}
+.note{font-size:.78rem;color:var(--mu);background:rgba(245,158,11,.12);border-radius:8px;padding:4px 10px;display:inline-block}
+.num{font:800 2.2rem Poppins;color:var(--or)}
+.cta{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;text-align:center;border-radius:24px;padding:46px 20px}
+footer{background:var(--navy);color:#cbd5e1;padding:40px 0 90px;font-size:.92rem}footer h3{color:#fff}
+input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;margin-top:4px}
+label{font-weight:500;font-size:.9rem}.f{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.full{grid-column:1/-1}
+.err{color:#dc2626;font-size:.8rem;min-height:1em}.ok{background:#dcfce7;color:#166534;padding:14px;border-radius:10px}.bad{background:#fee2e2;color:#991b1b;padding:14px;border-radius:10px}
+.fl button.on{background:var(--blue);color:#fff}.fl button{margin:0 6px 14px 0;padding:8px 16px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+ul.k{padding-left:18px;margin:6px 0}
+#fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:50;width:60px;height:60px;border-radius:50%;border:0;background:var(--or);font-size:1.6rem;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+#chat{position:fixed;right:18px;bottom:calc(88px + env(safe-area-inset-bottom,0px));z-index:50;width:min(380px,calc(100vw - 36px));height:min(540px,70vh);background:var(--card);border:1px solid var(--bd);border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden}
+#chat.open{display:flex}.ch{background:var(--navy);color:#fff;padding:14px 16px;font-family:Poppins;font-weight:600}.ch small{display:block;font:400 .75rem Inter;opacity:.75}
+#msgs{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:85%;padding:10px 14px;border-radius:14px;white-space:pre-wrap;font-size:.92rem}.m.a{background:var(--lt);align-self:flex-start}.m.u{background:var(--blue);color:#fff;align-self:flex-end}
+.sg{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 8px}.sg button{font-size:.78rem;padding:6px 10px;border-radius:99px;border:1px solid var(--blue);background:none;color:var(--blue);cursor:pointer}
+.ci{display:flex;gap:8px;padding:10px;border-top:1px solid var(--bd)}.ci input{margin:0}.ci button{border:0;background:var(--blue);color:#fff;border-radius:10px;padding:0 16px;cursor:pointer}
+.dots span{animation:b 1s infinite;display:inline-block}.dots span:nth-child(2){animation-delay:.2s}.dots span:nth-child(3){animation-delay:.4s}@keyframes b{50%{opacity:.2}}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+</style></head><body>
+<nav><div class="w"><a href="#home" class="logo">ABHINAV<b> CLASSES</b></a>
+<button class="burger" aria-label="Menu" onclick="document.getElementById('mn').classList.toggle('open')">☰</button>
+<div class="menu" id="mn"></div></div></nav>
+<main id="app"></main>
+<footer><div class="w g"><div><h3>Abhinav Classes</h3>Your Dreams, Our Guidance – Excellence in PCM & JEE Preparation.</div>
+<div><h3>Contact</h3>Phone: [placeholder]<br>Email: [placeholder]<br>Address: [placeholder]</div>
+<div><h3>Follow</h3>Instagram · YouTube · Facebook · Telegram<br><span style="opacity:.6">(links to be added)</span></div></div></footer>
+<button id="fab" aria-label="Open Abhinav AI chat">💬</button>
+<div id="chat" role="dialog" aria-label="Abhinav AI"><div class="ch">Abhinav AI<small>Your Personal Study Assistant</small></div><div id="msgs"></div><div class="sg" id="sg"></div>
+<form class="ci" id="cf"><input id="ci" placeholder="Ask a doubt…" aria-label="Message" autocomplete="off"><button>Send</button></form></div>
+<script>
+const P=[['home','Home'],['about','About'],['courses','Courses'],['faculty','Faculty'],['resources','Resources'],['contact','Contact']];
+const F=[['Neeraj Soam','Mathematics','📐',['Mathematics for Class 11th and 12th','JEE Main & Advanced problem-solving','Conceptual understanding and mathematical thinking']],
+['Sheoran Sir','Physics','⚛️',['Physics for Class 11th and 12th','JEE Main & Advanced preparation','Concepts, numerical problems and applications']],
+['Attri Sir','Chemistry','🧪',['Chemistry for Class 11th and 12th','JEE Main & Advanced preparation','Physical, Organic and Inorganic Chemistry']]];
+const C=[['Class 11th PCM','c11','Strong foundation in Physics, Chemistry and Mathematics.'],['Class 12th PCM','c12','Board-aligned depth with JEE-level problem solving.'],['JEE Main Foundation','jee','Concept-to-speed training for JEE Main.'],['JEE Advanced Preparation','jee','Advanced multi-concept problems and analysis.'],['Board Examination Preparation','c12','Structured CBSE board revision and answer writing.']];
+const fc=f=>`<div class="c"><div class="ph">${f[0][0]}</div><span class="tag">${f[1]}</span><h3>${f[0]}</h3><ul class="k">${f[3].map(x=>`<li>${x}</li>`).join('')}</ul><span class="note">Photo placeholder – replace with real photo</span></div>`;
+const cc=c=>`<div class="c" data-t="${c[1]}"><h3>${c[0]}</h3><p>${c[2]}</p><b>Subjects:</b> <span class="pill">Physics</span><span class="pill">Chemistry</span><span class="pill">Mathematics</span>
+<ul class="k"><li><b>Outcomes:</b> clear concepts, accuracy, exam temperament</li><li><b>Material:</b> notes & practice sheets (details to be confirmed)</li><li><b>Tests:</b> regular tests & assessments (schedule to be confirmed)</li></ul><a class="btn b3" href="#contact" onclick="window.pre='${c[0]}'">Enquire / Admission</a></div>`;
+const ft=`<section><div class="w"><div class="cta"><h2>Start your JEE journey with Abhinav Classes</h2><p>Admissions enquiries are open.</p><a class="btn b1" href="#contact">Enquire Now</a></div></div></section>`;
+const R={
+home:()=>`<div class="hero"><div class="w"><div><span class="pill" style="background:rgba(245,158,11,.2);color:var(--or)">JEE Main · JEE Advanced · CBSE Boards</span><h1>Build Your Future with <span>Abhinav Classes</span></h1><p>Master Physics, Chemistry & Mathematics with expert guidance for JEE Main, JEE Advanced and CBSE Boards.</p><p><i>"Your Dreams, Our Guidance – Excellence in PCM & JEE Preparation."</i></p><a class="btn b1" href="#courses">Explore Courses</a> <a class="btn b2" href="#contact">Join Our Classes</a></div>
+<div class="art"><svg viewBox="0 0 300 260"><circle cx="150" cy="130" r="100" fill="#2563EB" opacity=".3"/><ellipse cx="150" cy="130" rx="110" ry="40" fill="none" stroke="#F59E0B" stroke-width="3"/><ellipse cx="150" cy="130" rx="110" ry="40" fill="none" stroke="#fff" stroke-width="2" transform="rotate(60 150 130)"/><ellipse cx="150" cy="130" rx="110" ry="40" fill="none" stroke="#fff" stroke-width="2" transform="rotate(-60 150 130)"/><circle cx="150" cy="130" r="14" fill="#F59E0B"/><text x="150" y="238" fill="#fff" font-size="18" text-anchor="middle" font-family="Poppins">π · ∑ · ∫ · H₂O · F=ma</text></svg></div></div></div>
+<section><div class="w"><div class="t"><span class="tag">Subjects</span><h2>Physics, Chemistry & Mathematics</h2></div><div class="g">
+<div class="c"><div class="ic">⚛️</div><h3>Physics</h3><p>Concepts, numericals and real-world applications.</p></div><div class="c"><div class="ic">🧪</div><h3>Chemistry</h3><p>Physical, Organic and Inorganic Chemistry.</p></div><div class="c"><div class="ic">📐</div><h3>Mathematics</h3><p>Problem-solving and mathematical thinking.</p></div></div></div></section>
+<section class="alt"><div class="w"><div class="t"><span class="tag">Why Abhinav</span><h2>Why Choose Abhinav Classes</h2></div><div class="g">
+<div class="c"><h3>🎯 Conceptual clarity</h3><p>Understand the 'why' before the 'how'.</p></div><div class="c"><h3>🧠 Problem solving</h3><p>JEE-level practice built step by step.</p></div><div class="c"><h3>📝 Regular tests</h3><p>Ongoing assessments to track progress.</p></div><div class="c"><h3>🤖 Abhinav AI</h3><p>24/7 AI study assistant for doubts and practice.</p></div></div></div></section>
+<section><div class="w"><div class="t"><span class="tag">Faculty</span><h2>Learn from our Faculty</h2></div><div class="g">${F.map(fc).join('')}</div></div></section>
+<section class="alt"><div class="w"><div class="t"><span class="tag">Results</span><h2>Our Numbers</h2><span class="note">Placeholder statistics – edit with verified figures</span></div><div class="g" style="text-align:center">
+${[['500+','Students'],['3','Expert Faculty'],['5','Courses'],['95%','Satisfaction']].map(s=>`<div class="c"><div class="num" contenteditable="true" spellcheck="false">${s[0]}</div>${s[1]}</div>`).join('')}</div></div></section>
+<section><div class="w"><div class="t"><h2>What Students Say</h2><span class="note">Sample testimonials – not real reviews</span></div><div class="g">
+${['The concepts finally clicked for me.','Weekly tests kept me consistent.','Doubt support was excellent.'].map((q,i)=>`<div class="c"><p>"${q}"</p><b>Sample Student ${i+1}</b></div>`).join('')}</div></div></section>${ft}`,
+about:()=>`<section><div class="w"><div class="t"><span class="tag">About Us</span><h2>Our Story & Vision</h2><p>Abhinav Classes helps Class 11th and 12th students build deep PCM understanding and confidence for JEE Main, JEE Advanced and Boards.</p></div><div class="g">
+<div class="c"><h3>🎓 Mission</h3><p>Make quality PCM guidance accessible and result-oriented.</p></div><div class="c"><h3>📘 Philosophy</h3><p>Concepts first, then problem-solving, then regular practice.</p></div><div class="c"><h3>🚀 JEE Approach</h3><p>Concept clarity → graded problems → timed tests → analysis.</p></div></div>
+<div class="t" style="margin-top:50px"><h2>Meet the Faculty</h2></div><div class="g">${F.map(fc).join('')}</div></div></section>${ft}`,
+courses:()=>`<section><div class="w"><div class="t"><span class="tag">Courses</span><h2>Choose Your Course</h2></div><div class="fl"><button class="on" data-f="all">All</button><button data-f="c11">Class 11</button><button data-f="c12">Class 12</button><button data-f="jee">JEE</button></div><div class="g" id="cg">${C.map(cc).join('')}</div></div></section>`,
+faculty:()=>`<section><div class="w"><div class="t"><span class="tag">Faculty</span><h2>Our Faculty</h2><p>Detailed qualifications to be added by the institute.</p></div><div class="g">${F.map(fc).join('')}</div></div></section>${ft}`,
+resources:()=>`<section><div class="w"><div class="t"><span class="tag">Resources</span><h2>Student Resources</h2><span class="note">PDF links are placeholders</span></div><div class="g">
+${[['⚛️','Physics'],['🧪','Chemistry'],['📐','Mathematics']].flatMap(s=>['11','12'].map(k=>`<div class="c"><h3>${s[0]} ${s[1]} – Class ${k}</h3><ul class="k"><li>Notes (PDF placeholder)</li><li>Formula & revision sheet</li><li>JEE practice questions</li><li>PYQs</li></ul></div>`)).join('')}
+<div class="c"><h3>📅 Mock Tests</h3><p>Schedule to be announced.</p></div><div class="c"><h3>📢 Announcements</h3><p>No announcements yet.</p></div></div></div></section>`,
+contact:()=>`<section><div class="w"><div class="t"><span class="tag">Admissions</span><h2>Admission Enquiry</h2></div><div class="g" style="grid-template-columns:1.4fr 1fr"><form class="c f" id="ef" novalidate>
+<div><label>Student name*<input name="student"></label><div class="err"></div></div><div><label>Parent name*<input name="parent"></label><div class="err"></div></div>
+<div><label>Mobile*<input name="mobile" inputmode="tel"></label><div class="err"></div></div><div><label>Email*<input name="email" type="email"></label><div class="err"></div></div>
+<div><label>Class*<select name="cls"><option value="">Select</option><option>11th</option><option>12th</option></select></label><div class="err"></div></div>
+<div><label>Course*<select name="course"><option value="">Select</option>${C.map(c=>`<option>${c[0]}</option>`).join('')}</select></label><div class="err"></div></div>
+<div class="full"><label>Preferred subject<select name="subj"><option>All (PCM)</option><option>Physics</option><option>Chemistry</option><option>Mathematics</option></select></label></div>
+<div class="full"><label>Message<textarea name="msg" rows="3"></textarea></label></div><div class="full"><button class="btn b3" id="sb">Submit Enquiry</button><div id="st" role="status" style="margin-top:10px"></div></div></form>
+<div class="c"><h3>Reach Us</h3><p>📞 Phone: [placeholder]<br>✉️ Email: [placeholder]<br>📍 Address: [placeholder]</p><a class="btn b1" href="#contact" onclick="alert('Add WhatsApp number')">WhatsApp</a><div class="ph" style="aspect-ratio:16/9;margin-top:14px;font-size:1rem">Google Maps embed placeholder</div></div></div></div></section>`};
+const $=s=>document.querySelector(s);
+function route(){let h=(location.hash||'#home').slice(1);if(!R[h])h='home';$('#app').innerHTML=R[h]();
+$('#mn').innerHTML=P.map(p=>`<a href="#${p[0]}" class="${p[0]==h?'on':''}">${p[1]}</a>`).join('');$('#mn').classList.remove('open');scrollTo(0,0);
+const t={home:'Abhinav Classes – PCM & JEE Coaching'};document.title=(t[h]||P.find(p=>p[0]==h)[1]+' | Abhinav Classes');
+document.querySelectorAll('.fl button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.fl button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('#cg>.c').forEach(c=>c.style.display=(b.dataset.f=='all'||c.dataset.t==b.dataset.f)?'':'none')});
+const f=$('#ef');if(f){if(window.pre)f.course.value=window.pre;f.onsubmit=submit}}
+async function submit(e){e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f)),r={student:'Enter student name',parent:'Enter parent name',cls:'Select class',course:'Select course'};let ok=true;
+f.querySelectorAll('.err').forEach(x=>x.textContent='');
+const set=(n,m)=>{f[n].closest('div').querySelector('.err').textContent=m;ok=false};
+for(const k in r)if(!d[k])set(k,r[k]);if(!/^[6-9]\d{9}$/.test((d.mobile||'').replace(/\D/g,'').slice(-10))||(d.mobile||'').replace(/\D/g,'').length<10)set('mobile','Enter a valid 10-digit mobile');
+if(!/^\S+@\S+\.\S+$/.test(d.email||''))set('email','Enter a valid email');if(!ok)return;
+const st=$('#st');$('#sb').disabled=true;st.className='';st.textContent='Sending…';
+try{const db=await claude.use('db');if(!db)throw 0;await db.collection('enquiries').doc('e'+Date.now()).set({...d,at:new Date().toISOString()});st.className='ok';st.textContent='Thank you! Your enquiry has been received. We will contact you soon.';f.reset()}
+catch(x){st.className='bad';st.textContent='Could not submit right now. Please try again or contact the institute directly.'}$('#sb').disabled=false}
+addEventListener('hashchange',route);route();
+// AI chat
+const SYS="You are Abhinav AI, the study assistant of Abhinav Classes, a PCM coaching institute for Class 11/12, JEE Main, JEE Advanced and CBSE Boards. Faculty: Neeraj Soam (Mathematics), Sheoran Sir (Physics), Attri Sir (Chemistry). Courses: Class 11 PCM, Class 12 PCM, JEE Main Foundation, JEE Advanced Preparation, Board Exam Preparation. Help with PCM doubts, step-by-step solutions, MCQs, formula notes, study plans and course guidance. Be clear and concise. Never invent fees, phone numbers, addresses, results or faculty qualifications; for those, direct students to the Contact & Admissions page.";
+let H=[],busy=false,sample;
+const M=(t,c)=>{const d=document.createElement('div');d.className='m '+c;d.textContent=t;$('#msgs').append(d);$('#msgs').scrollTop=1e9;return d};
+M("Hi! I'm Abhinav AI. What would you like to learn today?",'a');
+['Explain a Physics concept','Solve a Maths problem','Ask a Chemistry doubt','Give me JEE practice questions','Tell me about admissions'].forEach(s=>{const b=document.createElement('button');b.textContent=s;b.onclick=()=>send(s);$('#sg').append(b)});
+$('#fab').onclick=()=>$('#chat').classList.toggle('open');
+$('#cf').onsubmit=e=>{e.preventDefault();const v=$('#ci').value.trim();if(v){$('#ci').value='';send(v)}};
+async function send(t){if(busy)return;busy=true;$('#sg').style.display='none';M(t,'u');H.push({role:'user',content:t});
+const b=M('','a');b.innerHTML='<span class="dots"><span>●</span><span>●</span><span>●</span></span>';
+try{sample=sample||await claude.use('sample');if(!sample)throw 0;
+const r=await sample([{role:'user',content:SYS+'\n\nConversation so far:\n'+H.slice(-10).map(m=>m.role+': '+m.content).join('\n')}].slice(-1),{cache:false,onText:({text})=>{b.textContent=text;$('#msgs').scrollTop=1e9}});
+b.textContent=r.text;H.push({role:'assistant',content:r.text})}
+catch(e){b.textContent='Sorry, Abhinav AI is unavailable right now. Please try again shortly.'}busy=false}
+</script></body></html>
